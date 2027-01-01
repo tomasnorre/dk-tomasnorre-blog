@@ -78,7 +78,7 @@
     </p>
     <div class="flex flex-col md:flex-row justify-center ">
         <span class="md:mr-2">
-            &copy; <a href="{{ $page->baseUrl }}" title="Tomas Norre">Tomas Norre</a> {{ date('Y') }}.
+            &copy; <a href="{{ $page->baseUrl }}" title="Tomas Norre">Tomas Norre</a> 2021 - {{ date('Y') }}.
         </span>
 
         <span>
